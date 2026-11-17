@@ -85,6 +85,11 @@
 
 == Skills & Languages
 
+*Technical Skills*
+#for (category, skills) in cv.technical_skills [
+  - *#category.replace("_", " ")*: #skills.join(", ")
+]
+
 #grid(
   columns: (1fr, 1fr),
   gutter: 1em,
