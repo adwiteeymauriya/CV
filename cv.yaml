@@ -13,6 +13,16 @@ summary: |
   12 years of hands-on experience building and scaling AI applications that enable platforms and products, highly proficient in both Python and TypeScript for backend and full-stack development. Founded Flaredog, delivering 5+ enterprise AI solutions with 30% efficiency gains. Led teams processing 200M+ daily records, achieving $10M+ annual cost savings at Tripadvisor. Reduced model inference time by 3X and cut cloud costs by 25% at Liquidity Capital. Deep expertise in LLMs, Langgraph, and fintech ML—from PD models improving accuracy by 15% to financial chatbots handling 5,000+ queries monthly. Ph.D. in Physics with supercomputing experience (100K+ CPU cores).
 
 work_experience:
+  - title: Senior Staff Engineer
+    company: Tahaluf
+    location: Abu Dhabi, UAE
+    start_date: Sep/2026
+    end_date: Present
+    details:
+      - Built a computer use harness at Tahaluf.
+      - Built an agentic workforce for the Ministry of Cabinet Affairs.
+      - Led a team of four engineers.
+
   - title: Staff AI Engineer
     company: Qdata, Contango - ADQ Group
     location: Abu Dhabi, UAE
